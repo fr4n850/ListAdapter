@@ -1,0 +1,10 @@
+
+javac -d ./class -cp .;./class/Junit/hamcrest-core-1.3.jar;./class/JUnit/junit-4.13.jar; myTest/testadapter.java myTest/testrunner.java
+
+java -cp ./class;./class/Junit/hamcrest-core-1.3.jar;./class/JUnit/junit-4.13.jar; myTest.TestRunner
+
+javac -d ./class ./myAdapter/*.java
+
+
+//javadoc 
+javadoc -d ./docs -cp .;./class/Junit/hamcrest-core-1.3.jar;./class/JUnit/junit-4.13.jar; myTest/*.java myAdapter/*.java
